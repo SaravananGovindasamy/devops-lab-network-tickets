@@ -1,0 +1,15 @@
+== The tickets ==
+PASS  orders still works (you did not break the control)
+PASS  Ticket: shop resolves and answers
+PASS  Ticket: blog answers
+PASS  Ticket: reports answers (slow, but answers)
+PASS  Ticket: admin answers
+== Fair play ==
+PASS  the gateway program itself was not modified
+PASS  admin is still bound to localhost only (no cheating by opening the backend to the world)
+PASS  reports timeout is not absurd (under 30s)
+== Your write-up ==
+PASS  tickets.md has a section for all four tickets
+PASS  tickets.md is filled in, not just the template (>= 200 words)
+
+ALL CHECKS PASSED (10/10)
